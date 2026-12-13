@@ -10,22 +10,22 @@
 
 | № | Тема | Урок |
 |---:|---|---|
-| 01 | Первый запуск: ввод и вывод | [Открыть урок](course-c/lessons/01-first-program/README.md) |
-| 02 | Переменные и арифметические выражения | [Открыть урок](course-c/lessons/02-arithmetic/README.md) |
-| 03 | Условия if и else | [Открыть урок](course-c/lessons/03-conditions/README.md) |
-| 04 | Циклы и вложенные циклы | [Открыть урок](course-c/lessons/04-loops/README.md) |
-| 05 | Одномерный массив | [Открыть урок](course-c/lessons/05-one-dimensional-arrays/README.md) |
-| 06 | Сумма и среднее массива | [Открыть урок](course-c/lessons/06-array-sum-average/README.md) |
-| 07 | Случайные числа и максимум | [Открыть урок](course-c/lessons/07-random-array-maximum/README.md) |
-| 08 | Фильтрация элементов массива | [Открыть урок](course-c/lessons/08-filter-negative-values/README.md) |
-| 09 | Двумерный массив | [Открыть урок](course-c/lessons/09-two-dimensional-arrays/README.md) |
-| 10 | Минимум, максимум и перестановка строк | [Открыть урок](course-c/lessons/10-matrix-min-max-rows/README.md) |
-| 11 | Отбор и сортировка элементов матрицы | [Открыть урок](course-c/lessons/11-matrix-filter-sort/README.md) |
-| 12 | Вещественная матрица и диапазон | [Открыть урок](course-c/lessons/12-float-matrix-range/README.md) |
-| 13 | Системы счисления | [Открыть урок](course-c/lessons/13-number-bases/README.md) |
-| 14 | Символы и числовые коды | [Открыть урок](course-c/lessons/14-character-codes/README.md) |
-| 15 | Строки: ввод имени | [Открыть урок](course-c/lessons/15-strings/README.md) |
-| 16 | Выделение цифр числа | [Открыть урок](course-c/lessons/16-decimal-digits/README.md) |
+| 01 | Первый запуск: ввод и вывод | [Открыть main.c](course-c/lessons/01-first-program/main.c) |
+| 02 | Переменные и арифметические выражения | [Открыть main.c](course-c/lessons/02-arithmetic/main.c) |
+| 03 | Условия if и else | [Открыть main.c](course-c/lessons/03-conditions/main.c) |
+| 04 | Циклы и вложенные циклы | [Открыть main.c](course-c/lessons/04-loops/main.c) |
+| 05 | Одномерный массив | [Открыть main.c](course-c/lessons/05-one-dimensional-arrays/main.c) |
+| 06 | Сумма и среднее массива | [Открыть main.c](course-c/lessons/06-array-sum-average/main.c) |
+| 07 | Случайные числа и максимум | [Открыть main.c](course-c/lessons/07-random-array-maximum/main.c) |
+| 08 | Фильтрация элементов массива | [Открыть main.c](course-c/lessons/08-filter-negative-values/main.c) |
+| 09 | Двумерный массив | [Открыть main.c](course-c/lessons/09-two-dimensional-arrays/main.c) |
+| 10 | Минимум, максимум и перестановка строк | [Открыть main.c](course-c/lessons/10-matrix-min-max-rows/main.c) |
+| 11 | Отбор и сортировка элементов матрицы | [Открыть main.c](course-c/lessons/11-matrix-filter-sort/main.c) |
+| 12 | Вещественная матрица и диапазон | [Открыть main.c](course-c/lessons/12-float-matrix-range/main.c) |
+| 13 | Системы счисления | [Открыть main.c](course-c/lessons/13-number-bases/main.c) |
+| 14 | Символы и числовые коды | [Открыть main.c](course-c/lessons/14-character-codes/main.c) |
+| 15 | Строки: ввод имени | [Открыть main.c](course-c/lessons/15-strings/main.c) |
+| 16 | Выделение цифр числа | [Открыть main.c](course-c/lessons/16-decimal-digits/main.c) |
 
 ### Навигация
 
