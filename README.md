@@ -1,58 +1,68 @@
-# C — учебные материалы и практикум
+# C — курс по языку C (лекции и лабораторные)
 
-Небольшой репозиторий с исходными материалами и структурированным курсом по языку C.
+> Конспект, собранный из 56 фотографий лекций и лабораторных работ: от первого `printf` — до матриц, строк, систем счисления и выделения цифр числа.
 
-## Практикум по C17
+![Language](https://img.shields.io/badge/language-C17-blue) ![License](https://img.shields.io/badge/license-MIT-green) ![Lessons](https://img.shields.io/badge/lessons-16-orange)
 
-> От первых операций ввода-вывода — к массивам, матрицам, строкам и системам счисления.
+## Что внутри
 
-В [курсе по C](course-c/README.md) собраны 16 последовательных уроков. В каждом есть объяснение темы и готовый пример `main.c`, который можно собрать отдельно.
+Фотографии с лекций переработаны в **16 последовательных уроков**: в каждом — объяснение темы и готовый пример `main.c`, который собирается отдельно любым компилятором. Код переписан в чистом C17 с проверками ввода и границ массивов.
 
-| № | Тема | Урок |
+| № | Тема | Код |
 |---:|---|---|
-| 01 | Первый запуск: ввод и вывод | [Открыть main.c](course-c/lessons/01-first-program/main.c) |
-| 02 | Переменные и арифметические выражения | [Открыть main.c](course-c/lessons/02-arithmetic/main.c) |
-| 03 | Условия if и else | [Открыть main.c](course-c/lessons/03-conditions/main.c) |
-| 04 | Циклы и вложенные циклы | [Открыть main.c](course-c/lessons/04-loops/main.c) |
-| 05 | Одномерный массив | [Открыть main.c](course-c/lessons/05-one-dimensional-arrays/main.c) |
-| 06 | Сумма и среднее массива | [Открыть main.c](course-c/lessons/06-array-sum-average/main.c) |
-| 07 | Случайные числа и максимум | [Открыть main.c](course-c/lessons/07-random-array-maximum/main.c) |
-| 08 | Фильтрация элементов массива | [Открыть main.c](course-c/lessons/08-filter-negative-values/main.c) |
-| 09 | Двумерный массив | [Открыть main.c](course-c/lessons/09-two-dimensional-arrays/main.c) |
-| 10 | Минимум, максимум и перестановка строк | [Открыть main.c](course-c/lessons/10-matrix-min-max-rows/main.c) |
-| 11 | Отбор и сортировка элементов матрицы | [Открыть main.c](course-c/lessons/11-matrix-filter-sort/main.c) |
-| 12 | Вещественная матрица и диапазон | [Открыть main.c](course-c/lessons/12-float-matrix-range/main.c) |
-| 13 | Системы счисления | [Открыть main.c](course-c/lessons/13-number-bases/main.c) |
-| 14 | Символы и числовые коды | [Открыть main.c](course-c/lessons/14-character-codes/main.c) |
-| 15 | Строки: ввод имени | [Открыть main.c](course-c/lessons/15-strings/main.c) |
-| 16 | Выделение цифр числа | [Открыть main.c](course-c/lessons/16-decimal-digits/main.c) |
+| 01 | Первый запуск: ввод и вывод | [main.c](course-c/lessons/01-first-program/main.c) |
+| 02 | Переменные и арифметические выражения | [main.c](course-c/lessons/02-arithmetic/main.c) |
+| 03 | Условия `if` и `else` | [main.c](course-c/lessons/03-conditions/main.c) |
+| 04 | Циклы и вложенные циклы | [main.c](course-c/lessons/04-loops/main.c) |
+| 05 | Одномерный массив | [main.c](course-c/lessons/05-one-dimensional-arrays/main.c) |
+| 06 | Сумма и среднее массива | [main.c](course-c/lessons/06-array-sum-average/main.c) |
+| 07 | Случайные числа и максимум | [main.c](course-c/lessons/07-random-array-maximum/main.c) |
+| 08 | Фильтрация элементов массива | [main.c](course-c/lessons/08-filter-negative-values/main.c) |
+| 09 | Двумерный массив | [main.c](course-c/lessons/09-two-dimensional-arrays/main.c) |
+| 10 | Минимум, максимум и перестановка строк | [main.c](course-c/lessons/10-matrix-min-max-rows/main.c) |
+| 11 | Отбор и сортировка элементов матрицы | [main.c](course-c/lessons/11-matrix-filter-sort/main.c) |
+| 12 | Вещественная матрица и диапазон | [main.c](course-c/lessons/12-float-matrix-range/main.c) |
+| 13 | Системы счисления | [main.c](course-c/lessons/13-number-bases/main.c) |
+| 14 | Символы и числовые коды | [main.c](course-c/lessons/14-character-codes/main.c) |
+| 15 | Строки: ввод имени | [main.c](course-c/lessons/15-strings/main.c) |
+| 16 | Выделение цифр числа | [main.c](course-c/lessons/16-decimal-digits/main.c) |
 
-### Навигация
+## Структура репозитория
 
-- [Все уроки и команды сборки](course-c/README.md)
-- [План курса](course-c/docs/course-outline.md)
-- [Карта «фотография → урок» с прямыми ссылками на исходники](course-c/docs/photo-map.md)
-- [Примечания к распознаванию и адаптации кода](course-c/docs/transcription-notes.md)
-- [Каталог исходных фотографий](%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0/)
+```
+C/
+├── Source.c                  # первая лабораторная в исходном виде (Цельсий → Фаренгейт)
+├── course-c/
+│   ├── README.md             # курс: уроки, сборка, карта источников
+│   ├── docs/
+│   │   ├── course-outline.md      # план курса с пояснением каждой темы
+│   │   ├── photo-map.md           # карта «фотография → урок» (56 снимков)
+│   │   └── transcription-notes.md # что менялось при переносе кода с фото
+│   └── lessons/
+│       └── 01…16-*/main.c        # по одному примеру на урок + README
+└── Новая папка/              # каталог исходных фотографий (JPEG)
+```
 
 ## Сборка примера
 
-Для урока открой папку с исходником и собери его компилятором GCC:
+Нужен компилятор GCC. Из папки урока:
 
 ```sh
 gcc -std=c17 -Wall -Wextra -Wpedantic main.c -o lesson
 ./lesson
 ```
 
-В Windows:
+В Windows (MinGW):
 
 ```powershell
 gcc -std=c17 -Wall -Wextra -Wpedantic main.c -o main.exe
 .\main.exe
 ```
 
-## Источники и редактура
+## Навигация
 
-Уроки подготовлены по фотографиям из каталога [«Новая папка»](%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0/). Фрагменты кода переписаны в чистом C17, а форматирование и имена переменных приведены к единому виду. Повторы и неоднозначные места зафиксированы в [карте фотографий](course-c/docs/photo-map.md) и [заметках](course-c/docs/transcription-notes.md).
-
-Фотографии остаются в существующем каталоге; курс содержит текст и исходники программ.
+- [Курс: уроки и карта источников](course-c/README.md)
+- [План курса с пояснением тем](course-c/docs/course-outline.md)
+- [Карта «фотография → урок»](course-c/docs/photo-map.md)
+- [Примечания к распознаванию и адаптации кода](course-c/docs/transcription-notes.md)
+- [Каталог исходных фотографий](%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0/)
